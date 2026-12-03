@@ -9,6 +9,20 @@ The program intentionally has no generic Agent Adapter registry and no fallback
 runtime. Its server speaks directly to Hermes so new Hermes capabilities can be
 captured without waiting for a cross-agent abstraction to change.
 
+
+![Hermes Trace Studio dashboard showing the overview of a sample turn](docs/images/trace-overview.png)
+
+*The dashboard above uses a synthetic trace to illustrate the available views.*
+
+## Explore a turn
+
+Start a live turn from the sidebar or import a session from the local Hermes
+database. Select a Trace to move between the visual overview, timeline, flow
+graph, external calls, prompt layers, and redacted raw events. The overview
+shows where the turn spends time and which kinds of operations it performs.
+The call and event views expose structured inputs and outputs, and a selected
+Trace can be exported for offline inspection.
+
 ## Capture channels
 
 - **Gateway** — starts and controls live turns through `hermes serve` and the
